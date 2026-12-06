@@ -1,0 +1,202 @@
+/* SIGMA — estilos compartidos (extraídos sin cambios de dashboard.html) */
+:root {
+  --sigma-bg-outer: #ebf2fb;
+  --sigma-surface: #ffffff;
+  --sigma-soft-fill: #eef4fc;
+  --sigma-navy: #123b7c;
+  --sigma-blue-top: #184999;
+  --sigma-blue-mid: #2b74d6;
+  --sigma-blue-bot: #7eb8f7;
+  --sigma-btn-blue: #529eff;
+  --sigma-btn-hover: #3f8ef2;
+  --sigma-text-muted: #6c7c93;
+  --sigma-border: #dce8f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--sigma-bg-outer);
+  color: var(--sigma-navy);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding-bottom: 88px;
+}
+
+.sigma-shell {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 14px;
+}
+
+.sigma-panel {
+  background-color: var(--sigma-surface);
+  border-radius: 26px;
+  box-shadow: 0 18px 40px rgba(18, 59, 124, 0.08);
+  padding: 18px;
+}
+
+/* Marca SIGMA con símbolo Sigma y texto vertical */
+.sigma-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  user-select: none;
+}
+
+.sigma-symbol {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  background: linear-gradient(180deg, #164694 0%, #56a2ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sigma-word-vertical {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #4f9cff;
+  line-height: 1;
+}
+
+/* Banner principal con degradado azul de la referencia */
+.sigma-hero-banner {
+  background: linear-gradient(
+    160deg,
+    var(--sigma-blue-top) 0%,
+    var(--sigma-blue-mid) 55%,
+    var(--sigma-blue-bot) 100%
+  );
+  border-radius: 20px;
+  padding: 20px;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.sigma-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background-color: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  color: #ffffff;
+}
+
+
+/* Tarjetas de módulos */
+.sigma-card {
+  background-color: var(--sigma-surface);
+  border: 1px solid var(--sigma-border);
+  border-radius: 18px;
+  padding: 16px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 8px 20px rgba(24, 73, 153, 0.05);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.sigma-card:hover,
+.sigma-card:focus {
+  transform: translateY(-2px);
+  border-color: var(--sigma-btn-blue);
+  box-shadow: 0 12px 24px rgba(82, 158, 255, 0.16);
+  color: inherit;
+}
+
+.sigma-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background-color: var(--sigma-soft-fill);
+  color: var(--sigma-blue-mid);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.sigma-card-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--sigma-navy);
+  margin-bottom: 4px;
+}
+
+.sigma-card-desc {
+  font-size: 0.8rem;
+  color: var(--sigma-text-muted);
+  line-height: 1.38;
+  margin-bottom: 12px;
+}
+
+.sigma-btn-action {
+  margin-top: auto;
+  background-color: var(--sigma-btn-blue);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 7px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  box-shadow: 0 6px 14px rgba(82, 158, 255, 0.35);
+}
+
+.sigma-card:hover .sigma-btn-action {
+  background-color: var(--sigma-btn-hover);
+}
+
+.sigma-info-strip {
+  background-color: var(--sigma-soft-fill);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 0.8rem;
+  color: #5b6d86;
+}
+
+/* Barra inferior fija para APK */
+.sigma-bottom-nav {
+  background-color: var(--sigma-surface);
+  border-top: 1px solid var(--sigma-border);
+  box-shadow: 0 -8px 24px rgba(18, 59, 124, 0.07);
+  z-index: 1030;
+}
+
+.sigma-bottom-nav .nav-link {
+  color: var(--sigma-text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 4px;
+}
+
+.sigma-bottom-nav .nav-link i {
+  font-size: 1.15rem;
+}
+
+.sigma-bottom-nav .nav-link.active {
+  color: var(--sigma-blue-mid);
+}
